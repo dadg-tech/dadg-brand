@@ -1,0 +1,102 @@
+{
+  "handy": {
+    "name": "Handy",
+    "tile": "#A3DFEF"
+  },
+  "shotsnap": {
+    "name": "ShotSnap",
+    "tile": "#FFBF97"
+  },
+  "check-in": {
+    "name": "Check-in",
+    "tile": "#FFE28A"
+  },
+  "vpn-tripper": {
+    "name": "VPN Tripper",
+    "tile": "#C4B6F5"
+  },
+  "dadg-id": {
+    "name": "DADG ID",
+    "tile": "#9FE0C8"
+  },
+  "poster": {
+    "name": "Check-in Poster",
+    "tile": "#FFA7AA"
+  },
+  "local-kb": {
+    "name": "Local KB",
+    "tile": "#F3D9AF"
+  },
+  "stack-run": {
+    "name": "Stack Run",
+    "tile": "#B8DF91"
+  },
+  "support": {
+    "name": "Support",
+    "tile": "#F7BBD8"
+  },
+  "dadg": {
+    "name": "DADG",
+    "tile": "#A4DDEC"
+  },
+  "skazka": {
+    "name": "Сказка обо мне",
+    "tile": "#E4C8FB"
+  },
+  "local-llm-bar": {
+    "name": "LocalLLMBar",
+    "tile": "#B9D5FF"
+  },
+  "kb-studio": {
+    "name": "KB Studio",
+    "tile": "#94DBD2"
+  },
+  "kb-voice": {
+    "name": "KB Voice",
+    "tile": "#A6DAFE"
+  },
+  "kb-drift-check": {
+    "name": "KB Drift",
+    "tile": "#F3BB8D"
+  },
+  "kb-digest": {
+    "name": "KB Digest",
+    "tile": "#F5D695"
+  },
+  "ai-usage-report": {
+    "name": "AI Usage",
+    "tile": "#F4B5CA"
+  },
+  "sync-harnesses": {
+    "name": "Sync Harnesses",
+    "tile": "#B8C2F0"
+  },
+  "arch-atlas": {
+    "name": "Arch Atlas",
+    "tile": "#AACAE6"
+  },
+  "hermes": {
+    "name": "Hermes",
+    "tile": "#FBBA89"
+  },
+  "glasshouse": {
+    "name": "Glasshouse",
+    "tile": "#C3E6E3"
+  },
+  "basket": {
+    "name": "Корзина",
+    "tile": "#C6E697"
+  },
+  "deploy": {
+    "name": "Deploy",
+    "tile": "#B4B1F0"
+  },
+  "checkin-mcp": {
+    "name": "Check-in MCP",
+    "tile": "#FCD294"
+  },
+  "meowair": {
+    "name": "MeowAir",
+    "tile": "#C4B6F5"
+  }
+}

@@ -1,0 +1,11 @@
+[tasks.build]
+description = "Regenerate CSS tokens and sync SwiftPM resources"
+run = "npm run build"
+
+[tasks.check]
+description = "Run the local verification harness"
+run = "./scripts/check.sh"
+
+[tasks.test]
+description = "Run Node and Swift tests"
+run = ["npm test", "swift test"]

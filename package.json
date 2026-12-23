@@ -1,0 +1,29 @@
+{
+  "name": "@dadg-tech/brand",
+  "version": "0.1.0",
+  "description": "DADG Loose Ink brand tokens, CSS custom properties, and product icons",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    "./loose-ink.css": "./loose-ink.css",
+    "./tokens.json": "./tokens.json",
+    "./catalog.json": "./catalog.json",
+    "./icons/*": "./icons/*"
+  },
+  "files": [
+    "catalog.json",
+    "design.md",
+    "export.mjs",
+    "icons",
+    "loose-ink.css",
+    "tokens.json"
+  ],
+  "scripts": {
+    "build": "node export.mjs && cp tokens.json catalog.json Sources/DADGBrand/Resources/",
+    "check": "node export.mjs --check",
+    "test": "node --test test/*.test.mjs"
+  }
+}
