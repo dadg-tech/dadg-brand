@@ -8,7 +8,7 @@ on:
 
 jobs:
   node:
-    runs-on: ubuntu-latest
+    runs-on: ${{ fromJSON(vars.CHECKIN_HOME_CI == 'true' && '["self-hosted","linux","x64","checkin-home"]' || (vars.CHECKIN_CLOUD_CI == 'blacksmith' && '["blacksmith-2vcpu-ubuntu-2404"]' || '["ubuntu-24.04"]')) }}
     permissions:
       contents: read
     steps:
@@ -22,7 +22,7 @@ jobs:
           npm test
 
   swift:
-    runs-on: macos-26
+    runs-on: ${{ vars.CHECKIN_CLOUD_CI == 'blacksmith' && 'blacksmith-6vcpu-macos-26' || 'macos-26' }}
     permissions:
       contents: read
     steps:
